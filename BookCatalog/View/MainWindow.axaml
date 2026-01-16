@@ -14,6 +14,7 @@
                 <x:String>По убыванию</x:String>
             </ComboBox.Items>
         </ComboBox>
+        
         <ListBox Grid.Column="1" Grid.Row="1" ItemsSource="" SelectedItem="">
             <ListBox.ItemTemplate>
                 <DataTemplate>
